@@ -100,7 +100,7 @@ function makeMove(index, player) {
   const cell = cells[index];
 
   const img = document.createElement("img");
-  img.src = player === HUMAN ? "frog.png" : "beetle.png";
+  img.src = player === HUMAN ? "Frog.png" : "Beetle.png";
   cell.appendChild(img);
 
   cell.classList.add(player);
@@ -236,3 +236,4 @@ clearHistoryBtn.onclick = () => {
   historyList.innerHTML = "";
   historyPanel.style.display = "none";
 };
+
